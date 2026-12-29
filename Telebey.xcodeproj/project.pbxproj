@@ -1,0 +1,725 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		100204CC1888F0C5E92E3D6B /* AccountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC90C1CBD0DEE25D9DBEF33C /* AccountView.swift */; };
+		29F4F9F55AAB2B7ADD54F6E9 /* PlansView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B03A36E1108D3F8060E3A09 /* PlansView.swift */; };
+		B8107B2E60CDC65F1B6F6CBD /* Playful.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DB1B15B63388E6037479357 /* Playful.swift */; };
+		354B28AB9DED03CD5144C414 /* Localize.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A38BDA40343312DDA7A286B /* Localize.swift */; };
+		382ACBBFE1A4F3533086AE0E /* TelebeyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AAB450AE146D79C9F671C01 /* TelebeyApp.swift */; };
+		562C56B27B5AB589EA253B4A /* Stickers.xcstickers in Resources */ = {isa = PBXBuildFile; fileRef = 190E5447A243768E301E6504 /* Stickers.xcstickers */; };
+		6086AAEA372351B08258A93F /* Reminders.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFBD2FDF9841191E64081482 /* Reminders.swift */; };
+		68F95FBA672F7C8B5CD8B817 /* OrdersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EEB001006626D602BB76C3B /* OrdersView.swift */; };
+		6C18EB885BCE1894E824D31C /* IBMPlexSansArabic-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = FDE546BB60A297BA6776C5C8 /* IBMPlexSansArabic-LICENSE.txt */; };
+		FCEE9A9612B53767CBDF018D /* HankenGrotesk-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 4B8B9EA68E68D3A155A184E2 /* HankenGrotesk-LICENSE.txt */; };
+		946873B6C98D05415AD4E286 /* Gabarito-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 83EA1D5E8ED5E19C866B1C2F /* Gabarito-LICENSE.txt */; };
+		70844A2E7BA44F2878F51B19 /* Avatar.swift in Sources */ = {isa = PBXBuildFile; fileRef = C195264131E993312EF5E537 /* Avatar.swift */; };
+		71706374EA0C8A896CBCCC69 /* AppLock.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7C53D740B013560D4FD8FF8 /* AppLock.swift */; };
+		7360C3C49C04BE7748DBDCAF /* Photo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C045E9D257D8CEFE8359AC5 /* Photo.swift */; };
+		780C4C33C322AF3CF65AF419 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = AA1DECBD781EB2D585EA2374 /* Localizable.strings */; };
+		7E1CA20DB542A847CCF2609F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B7D90708004BC239ADB10D47 /* Assets.xcassets */; };
+		889FF8265517F7EA7847CB71 /* IBMPlexSansArabic-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6165BD232D5436FADF7F3B67 /* IBMPlexSansArabic-Regular.ttf */; };
+		9136A4977854471316654C16 /* API.swift in Sources */ = {isa = PBXBuildFile; fileRef = E687E706CE2D971923614613 /* API.swift */; };
+		9AB164D37022805F2FDF1B1B /* CoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42D193F01A699B2CCE48461E /* CoreTests.swift */; };
+		9B26ADD744779E4DFB93B99F /* DataView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B8724A9ADCC54202A99EE85 /* DataView.swift */; };
+		9E2A39883A68CEB25EAAAA37 /* UsageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B82E4BD96298DE4B74DA2BE /* UsageView.swift */; };
+		A6D31EFAC0B949775F1C88BC /* WebPages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29D352416B065C5960B0DF12 /* WebPages.swift */; };
+		AFA5E1E355E6488631C2AA46 /* MoreViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B35C6894DD66F52572E42B6 /* MoreViews.swift */; };
+		B4A0C7B956275F3C2ADDF5CE /* HelpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7027327C6BC05E6B7ED525DB /* HelpView.swift */; };
+		4E33A824A01A14AC3E59E2E1 /* HankenGrotesk-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A1718D91EB5D41227A92EB8B /* HankenGrotesk-Regular.ttf */; };
+		CC6FD46901E879A93E4ADDC3 /* HankenGrotesk-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7056F8372025DB9906BE1CF3 /* HankenGrotesk-Bold.ttf */; };
+		871F70C7D53EFEA07070BD65 /* Gabarito-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7415FB1B130D8E5889FE2B41 /* Gabarito-ExtraBold.ttf */; };
+		B6DEFB9AE19D86A79B004739 /* GlassBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69E75886C17B93122CE1C5A3 /* GlassBar.swift */; };
+		B84661D268EE2891CDBDBB71 /* TelebeyStickers.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = BD73EBA728D1A3359B7423BC /* TelebeyStickers.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		C5218F8211E428D3322A8EB1 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = F0BF634421742CDA373026F3 /* InfoPlist.strings */; };
+		CF6D0372038EE89752859AD0 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20714880E63ABBAFE2E1F2E /* Store.swift */; };
+		D1F69F80A5F06F004D1E2B36 /* IBMPlexSansArabic-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 70D7C8B94D62ADD7E0324A4F /* IBMPlexSansArabic-SemiBold.ttf */; };
+		DE122811BD20488057C80D78 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40610873DFFE4F5533574103 /* Models.swift */; };
+		E06F208266EC04956C531837 /* Usage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF160795094A046066A126F3 /* Usage.swift */; };
+		E5729369E90844AF18B293B9 /* SignInView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D904529DBF56C662CDA0D0E /* SignInView.swift */; };
+		E7B1C169742CF45E126962DA /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 232FA2ABF4DC43B7A09ACB7D /* Theme.swift */; };
+		F18041AA495A74AFF3FEF13A /* AuthenticApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09266BD8881B10BF245B275F /* AuthenticApp.swift */; };
+		F318C120A67D4EBDFC0609A1 /* ShopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F6B41DD4AE41360D1FC9C5D /* ShopView.swift */; };
+		FE1E5CF67A1BD4D0CE6E3579 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 70DA401444E3B7BBFA380BA7 /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0347D5A6F4BCB5B84201892E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5BA3F50ED7FF4AB54379D3BB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 02EF9116539459287D2B6649;
+			remoteInfo = TelebeyStickers;
+		};
+		CF02EAAC9AAF22132B2C2B41 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5BA3F50ED7FF4AB54379D3BB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 66B7816985F5CF3F4DC2D5E5;
+			remoteInfo = Telebey;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		0D8B37A16F0725955B0B173E /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				B84661D268EE2891CDBDBB71 /* TelebeyStickers.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		09266BD8881B10BF245B275F /* AuthenticApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AuthenticApp.swift; sourceTree = "<group>"; };
+		17B4AA8DDBE149B4FA7CECF1 /* ar */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/Localizable.strings; sourceTree = "<group>"; };
+		190E5447A243768E301E6504 /* Stickers.xcstickers */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.stickers; path = Stickers.xcstickers; sourceTree = "<group>"; };
+		2187BDB651B3C7E363E83391 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		232FA2ABF4DC43B7A09ACB7D /* Theme.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		29D352416B065C5960B0DF12 /* WebPages.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WebPages.swift; sourceTree = "<group>"; };
+		2B82E4BD96298DE4B74DA2BE /* UsageView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UsageView.swift; sourceTree = "<group>"; };
+		3B03A36E1108D3F8060E3A09 /* PlansView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PlansView.swift; sourceTree = "<group>"; };
+		7DB1B15B63388E6037479357 /* Playful.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Playful.swift; sourceTree = "<group>"; };
+		3B35C6894DD66F52572E42B6 /* MoreViews.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MoreViews.swift; sourceTree = "<group>"; };
+		3C045E9D257D8CEFE8359AC5 /* Photo.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Photo.swift; sourceTree = "<group>"; };
+		3D904529DBF56C662CDA0D0E /* SignInView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SignInView.swift; sourceTree = "<group>"; };
+		40610873DFFE4F5533574103 /* Models.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		42D193F01A699B2CCE48461E /* CoreTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CoreTests.swift; sourceTree = "<group>"; };
+		A1718D91EB5D41227A92EB8B /* HankenGrotesk-Regular.ttf */ = {isa = PBXFileReference; includeInIndex = 1; path = "HankenGrotesk-Regular.ttf"; sourceTree = "<group>"; };
+		7056F8372025DB9906BE1CF3 /* HankenGrotesk-Bold.ttf */ = {isa = PBXFileReference; includeInIndex = 1; path = "HankenGrotesk-Bold.ttf"; sourceTree = "<group>"; };
+		7415FB1B130D8E5889FE2B41 /* Gabarito-ExtraBold.ttf */ = {isa = PBXFileReference; includeInIndex = 1; path = "Gabarito-ExtraBold.ttf"; sourceTree = "<group>"; };
+		596255D5AA52E7F582200D8D /* TelebeyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TelebeyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6165BD232D5436FADF7F3B67 /* IBMPlexSansArabic-Regular.ttf */ = {isa = PBXFileReference; includeInIndex = 1; path = "IBMPlexSansArabic-Regular.ttf"; sourceTree = "<group>"; };
+		6565F40FD0E92305ED655E79 /* en */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		69E75886C17B93122CE1C5A3 /* GlassBar.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GlassBar.swift; sourceTree = "<group>"; };
+		6B24A4DF9829548231640379 /* en */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		6F6B41DD4AE41360D1FC9C5D /* ShopView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ShopView.swift; sourceTree = "<group>"; };
+		7027327C6BC05E6B7ED525DB /* HelpView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HelpView.swift; sourceTree = "<group>"; };
+		70D7C8B94D62ADD7E0324A4F /* IBMPlexSansArabic-SemiBold.ttf */ = {isa = PBXFileReference; includeInIndex = 1; path = "IBMPlexSansArabic-SemiBold.ttf"; sourceTree = "<group>"; };
+		70DA401444E3B7BBFA380BA7 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		7AAB450AE146D79C9F671C01 /* TelebeyApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TelebeyApp.swift; sourceTree = "<group>"; };
+		4B8B9EA68E68D3A155A184E2 /* HankenGrotesk-LICENSE.txt */ = {isa = PBXFileReference; includeInIndex = 1; path = "HankenGrotesk-LICENSE.txt"; sourceTree = "<group>"; };
+		83EA1D5E8ED5E19C866B1C2F /* Gabarito-LICENSE.txt */ = {isa = PBXFileReference; includeInIndex = 1; path = "Gabarito-LICENSE.txt"; sourceTree = "<group>"; };
+		8A38BDA40343312DDA7A286B /* Localize.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Localize.swift; sourceTree = "<group>"; };
+		8B8724A9ADCC54202A99EE85 /* DataView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DataView.swift; sourceTree = "<group>"; };
+		8EEB001006626D602BB76C3B /* OrdersView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OrdersView.swift; sourceTree = "<group>"; };
+		A20714880E63ABBAFE2E1F2E /* Store.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		A8D28E6C6F44EA4886543FCE /* ar */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		B7D90708004BC239ADB10D47 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BD73EBA728D1A3359B7423BC /* TelebeyStickers.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = TelebeyStickers.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		BF160795094A046066A126F3 /* Usage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Usage.swift; sourceTree = "<group>"; };
+		BFBD2FDF9841191E64081482 /* Reminders.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Reminders.swift; sourceTree = "<group>"; };
+		C195264131E993312EF5E537 /* Avatar.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Avatar.swift; sourceTree = "<group>"; };
+		C7C53D740B013560D4FD8FF8 /* AppLock.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppLock.swift; sourceTree = "<group>"; };
+		D24129E657688FADCE4A8A36 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DC90C1CBD0DEE25D9DBEF33C /* AccountView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AccountView.swift; sourceTree = "<group>"; };
+		E687E706CE2D971923614613 /* API.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = API.swift; sourceTree = "<group>"; };
+		EEC3E4B86343678ACE24A85E /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F295FDCD52200D92B9FFB1D3 /* Telebey.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Telebey.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FDE546BB60A297BA6776C5C8 /* IBMPlexSansArabic-LICENSE.txt */ = {isa = PBXFileReference; includeInIndex = 1; path = "IBMPlexSansArabic-LICENSE.txt"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		305FBB29CCE2292D7D78DA74 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9A38F7C5DC96C6ACC5C3E4EF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		11B39D33C4D08C0433A95130 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F295FDCD52200D92B9FFB1D3 /* Telebey.app */,
+				BD73EBA728D1A3359B7423BC /* TelebeyStickers.appex */,
+				596255D5AA52E7F582200D8D /* TelebeyTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3CD7C4EE99C929B5D7E98D82 /* Telebey */ = {
+			isa = PBXGroup;
+			children = (
+				D24129E657688FADCE4A8A36 /* Info.plist */,
+				7AAB450AE146D79C9F671C01 /* TelebeyApp.swift */,
+				8D73A6D227821A75944C1CAD /* Core */,
+				C255FE36D24E613BDDCACE90 /* Views */,
+				6A4DEAA41E583E69D8BB5985 /* Resources */,
+			);
+			name = Telebey;
+			path = Telebey;
+			sourceTree = "<group>";
+		};
+		6A4DEAA41E583E69D8BB5985 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B7D90708004BC239ADB10D47 /* Assets.xcassets */,
+				70DA401444E3B7BBFA380BA7 /* PrivacyInfo.xcprivacy */,
+				AA1DECBD781EB2D585EA2374 /* Localizable.strings */,
+				F0BF634421742CDA373026F3 /* InfoPlist.strings */,
+				DCDC3142D93ED7EF95967044 /* Fonts */,
+			);
+			name = Resources;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		8D73A6D227821A75944C1CAD /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				E687E706CE2D971923614613 /* API.swift */,
+				C7C53D740B013560D4FD8FF8 /* AppLock.swift */,
+				09266BD8881B10BF245B275F /* AuthenticApp.swift */,
+				8A38BDA40343312DDA7A286B /* Localize.swift */,
+				40610873DFFE4F5533574103 /* Models.swift */,
+				3C045E9D257D8CEFE8359AC5 /* Photo.swift */,
+				BFBD2FDF9841191E64081482 /* Reminders.swift */,
+				A20714880E63ABBAFE2E1F2E /* Store.swift */,
+				BF160795094A046066A126F3 /* Usage.swift */,
+			);
+			name = Core;
+			path = Core;
+			sourceTree = "<group>";
+		};
+		A7E8AB2CEC044F693E66E254 /* TelebeyStickers */ = {
+			isa = PBXGroup;
+			children = (
+				EEC3E4B86343678ACE24A85E /* Info.plist */,
+				190E5447A243768E301E6504 /* Stickers.xcstickers */,
+			);
+			name = TelebeyStickers;
+			path = TelebeyStickers;
+			sourceTree = "<group>";
+		};
+		A88C001E0B233F9B613F00DC /* TelebeyTests */ = {
+			isa = PBXGroup;
+			children = (
+				42D193F01A699B2CCE48461E /* CoreTests.swift */,
+			);
+			name = TelebeyTests;
+			path = TelebeyTests;
+			sourceTree = "<group>";
+		};
+		C255FE36D24E613BDDCACE90 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				DC90C1CBD0DEE25D9DBEF33C /* AccountView.swift */,
+				C195264131E993312EF5E537 /* Avatar.swift */,
+				8B8724A9ADCC54202A99EE85 /* DataView.swift */,
+				69E75886C17B93122CE1C5A3 /* GlassBar.swift */,
+				7027327C6BC05E6B7ED525DB /* HelpView.swift */,
+				3B35C6894DD66F52572E42B6 /* MoreViews.swift */,
+				8EEB001006626D602BB76C3B /* OrdersView.swift */,
+				3B03A36E1108D3F8060E3A09 /* PlansView.swift */,
+				7DB1B15B63388E6037479357 /* Playful.swift */,
+				6F6B41DD4AE41360D1FC9C5D /* ShopView.swift */,
+				3D904529DBF56C662CDA0D0E /* SignInView.swift */,
+				232FA2ABF4DC43B7A09ACB7D /* Theme.swift */,
+				2B82E4BD96298DE4B74DA2BE /* UsageView.swift */,
+				29D352416B065C5960B0DF12 /* WebPages.swift */,
+			);
+			name = Views;
+			path = Views;
+			sourceTree = "<group>";
+		};
+		DCDC3142D93ED7EF95967044 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				A1718D91EB5D41227A92EB8B /* HankenGrotesk-Regular.ttf */,
+				7056F8372025DB9906BE1CF3 /* HankenGrotesk-Bold.ttf */,
+				7415FB1B130D8E5889FE2B41 /* Gabarito-ExtraBold.ttf */,
+				4B8B9EA68E68D3A155A184E2 /* HankenGrotesk-LICENSE.txt */,
+				83EA1D5E8ED5E19C866B1C2F /* Gabarito-LICENSE.txt */,
+				FDE546BB60A297BA6776C5C8 /* IBMPlexSansArabic-LICENSE.txt */,
+				6165BD232D5436FADF7F3B67 /* IBMPlexSansArabic-Regular.ttf */,
+				70D7C8B94D62ADD7E0324A4F /* IBMPlexSansArabic-SemiBold.ttf */,
+			);
+			name = Fonts;
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		EBB88A4C2DCF7754F1190C67 = {
+			isa = PBXGroup;
+			children = (
+				11B39D33C4D08C0433A95130 /* Products */,
+				3CD7C4EE99C929B5D7E98D82 /* Telebey */,
+				A7E8AB2CEC044F693E66E254 /* TelebeyStickers */,
+				A88C001E0B233F9B613F00DC /* TelebeyTests */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		02EF9116539459287D2B6649 /* TelebeyStickers */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B578641FADD1B2C8C268AFC0 /* Build configuration list for PBXNativeTarget "TelebeyStickers" */;
+			buildPhases = (
+				B4DA1579F16631CB60A4BAC6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TelebeyStickers;
+			productName = TelebeyStickers;
+			productReference = BD73EBA728D1A3359B7423BC /* TelebeyStickers.appex */;
+			productType = "com.apple.product-type.app-extension.messages-sticker-pack";
+		};
+		491A94D55888C2434A0EA445 /* TelebeyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5F869423F597B64F90445931 /* Build configuration list for PBXNativeTarget "TelebeyTests" */;
+			buildPhases = (
+				C2EEB7B332543F7070EC2B27 /* Sources */,
+				9A38F7C5DC96C6ACC5C3E4EF /* Frameworks */,
+				458B5714F825970FF59CFD25 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2F00FE39A6510B0610662624 /* PBXTargetDependency */,
+			);
+			name = TelebeyTests;
+			productName = TelebeyTests;
+			productReference = 596255D5AA52E7F582200D8D /* TelebeyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		66B7816985F5CF3F4DC2D5E5 /* Telebey */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1235F2C317E4B71099E2FC6F /* Build configuration list for PBXNativeTarget "Telebey" */;
+			buildPhases = (
+				6DB5C8BCEEFF9D1EC830E569 /* Sources */,
+				305FBB29CCE2292D7D78DA74 /* Frameworks */,
+				7D85865CA9C8EF3C475C6ED9 /* Resources */,
+				0D8B37A16F0725955B0B173E /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4DD80E5144822929CAC1C1D8 /* PBXTargetDependency */,
+			);
+			name = Telebey;
+			productName = Telebey;
+			productReference = F295FDCD52200D92B9FFB1D3 /* Telebey.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5BA3F50ED7FF4AB54379D3BB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+			};
+			buildConfigurationList = 6415843FB1A8A4448B8319D8 /* Build configuration list for PBXProject "Telebey" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				ar,
+				Base,
+			);
+			mainGroup = EBB88A4C2DCF7754F1190C67;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 11B39D33C4D08C0433A95130 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				66B7816985F5CF3F4DC2D5E5 /* Telebey */,
+				02EF9116539459287D2B6649 /* TelebeyStickers */,
+				491A94D55888C2434A0EA445 /* TelebeyTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		458B5714F825970FF59CFD25 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D85865CA9C8EF3C475C6ED9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7E1CA20DB542A847CCF2609F /* Assets.xcassets in Resources */,
+				FE1E5CF67A1BD4D0CE6E3579 /* PrivacyInfo.xcprivacy in Resources */,
+				780C4C33C322AF3CF65AF419 /* Localizable.strings in Resources */,
+				C5218F8211E428D3322A8EB1 /* InfoPlist.strings in Resources */,
+				4E33A824A01A14AC3E59E2E1 /* HankenGrotesk-Regular.ttf in Resources */,
+				CC6FD46901E879A93E4ADDC3 /* HankenGrotesk-Bold.ttf in Resources */,
+				871F70C7D53EFEA07070BD65 /* Gabarito-ExtraBold.ttf in Resources */,
+				FCEE9A9612B53767CBDF018D /* HankenGrotesk-LICENSE.txt in Resources */,
+				946873B6C98D05415AD4E286 /* Gabarito-LICENSE.txt in Resources */,
+				6C18EB885BCE1894E824D31C /* IBMPlexSansArabic-LICENSE.txt in Resources */,
+				889FF8265517F7EA7847CB71 /* IBMPlexSansArabic-Regular.ttf in Resources */,
+				D1F69F80A5F06F004D1E2B36 /* IBMPlexSansArabic-SemiBold.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B4DA1579F16631CB60A4BAC6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				562C56B27B5AB589EA253B4A /* Stickers.xcstickers in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6DB5C8BCEEFF9D1EC830E569 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				382ACBBFE1A4F3533086AE0E /* TelebeyApp.swift in Sources */,
+				9136A4977854471316654C16 /* API.swift in Sources */,
+				71706374EA0C8A896CBCCC69 /* AppLock.swift in Sources */,
+				F18041AA495A74AFF3FEF13A /* AuthenticApp.swift in Sources */,
+				354B28AB9DED03CD5144C414 /* Localize.swift in Sources */,
+				DE122811BD20488057C80D78 /* Models.swift in Sources */,
+				7360C3C49C04BE7748DBDCAF /* Photo.swift in Sources */,
+				6086AAEA372351B08258A93F /* Reminders.swift in Sources */,
+				CF6D0372038EE89752859AD0 /* Store.swift in Sources */,
+				E06F208266EC04956C531837 /* Usage.swift in Sources */,
+				100204CC1888F0C5E92E3D6B /* AccountView.swift in Sources */,
+				70844A2E7BA44F2878F51B19 /* Avatar.swift in Sources */,
+				9B26ADD744779E4DFB93B99F /* DataView.swift in Sources */,
+				B6DEFB9AE19D86A79B004739 /* GlassBar.swift in Sources */,
+				B4A0C7B956275F3C2ADDF5CE /* HelpView.swift in Sources */,
+				AFA5E1E355E6488631C2AA46 /* MoreViews.swift in Sources */,
+				68F95FBA672F7C8B5CD8B817 /* OrdersView.swift in Sources */,
+				29F4F9F55AAB2B7ADD54F6E9 /* PlansView.swift in Sources */,
+				B8107B2E60CDC65F1B6F6CBD /* Playful.swift in Sources */,
+				F318C120A67D4EBDFC0609A1 /* ShopView.swift in Sources */,
+				E5729369E90844AF18B293B9 /* SignInView.swift in Sources */,
+				E7B1C169742CF45E126962DA /* Theme.swift in Sources */,
+				9E2A39883A68CEB25EAAAA37 /* UsageView.swift in Sources */,
+				A6D31EFAC0B949775F1C88BC /* WebPages.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C2EEB7B332543F7070EC2B27 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9AB164D37022805F2FDF1B1B /* CoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2F00FE39A6510B0610662624 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Telebey;
+			target = 66B7816985F5CF3F4DC2D5E5 /* Telebey */;
+			targetProxy = CF02EAAC9AAF22132B2C2B41 /* PBXContainerItemProxy */;
+		};
+		4DD80E5144822929CAC1C1D8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = TelebeyStickers;
+			target = 02EF9116539459287D2B6649 /* TelebeyStickers */;
+			targetProxy = 0347D5A6F4BCB5B84201892E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		AA1DECBD781EB2D585EA2374 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				6B24A4DF9829548231640379 /* en */,
+				17B4AA8DDBE149B4FA7CECF1 /* ar */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		F0BF634421742CDA373026F3 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				6565F40FD0E92305ED655E79 /* en */,
+				A8D28E6C6F44EA4886543FCE /* ar */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		151EAEB8014032426A2DD69B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = Telebey/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.telebey.app;
+			};
+			name = Debug;
+		};
+		16C5F30D5CE8FAEB6568EFC6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOLS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TELEBEY_SERVER = "https://telebey.com";
+			};
+			name = Debug;
+		};
+		4B9AA60FC816AE0193278351 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = Telebey/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.telebey.app;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		64D09F33BB61A76B8CBE0F6E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				INFOPLIST_FILE = TelebeyStickers/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.telebey.app.stickers;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		978A164833FD6CF85D322094 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOLS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TELEBEY_SERVER = "https://telebey.com";
+			};
+			name = Release;
+		};
+		9A3C6E25B83D6C97BF78AD23 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				INFOPLIST_FILE = TelebeyStickers/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.telebey.app.stickers;
+				SKIP_INSTALL = YES;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A2807743EC06B09A673C2C7C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.telebey.app.tests;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Telebey.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Telebey";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D9702FDB2600EFE799BEC241 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.telebey.app.tests;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Telebey.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Telebey";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1235F2C317E4B71099E2FC6F /* Build configuration list for PBXNativeTarget "Telebey" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4B9AA60FC816AE0193278351 /* Release */,
+				151EAEB8014032426A2DD69B /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5F869423F597B64F90445931 /* Build configuration list for PBXNativeTarget "TelebeyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2807743EC06B09A673C2C7C /* Release */,
+				D9702FDB2600EFE799BEC241 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6415843FB1A8A4448B8319D8 /* Build configuration list for PBXProject "Telebey" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				16C5F30D5CE8FAEB6568EFC6 /* Debug */,
+				978A164833FD6CF85D322094 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B578641FADD1B2C8C268AFC0 /* Build configuration list for PBXNativeTarget "TelebeyStickers" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9A3C6E25B83D6C97BF78AD23 /* Release */,
+				64D09F33BB61A76B8CBE0F6E /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5BA3F50ED7FF4AB54379D3BB /* Project object */;
+}
